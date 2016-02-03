@@ -2,8 +2,8 @@
 
 # Participantes
 
-* David 
-* Ricardo
+* David Fdez Garrido (DFGarrido)
+* Ricardo Suárez (risuarez)
 
 # Descripión
 ......
