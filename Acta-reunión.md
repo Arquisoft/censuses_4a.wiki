@@ -5,5 +5,5 @@
 * David 
 * Ricardo
 
-# Descricpión
+# Descripión
 ......
